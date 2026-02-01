@@ -1,0 +1,11 @@
+# Environnements
+.venv/
+__pycache__/
+.idea/
+
+# Résultats générés
+results/
+solutions/
+
+# Fichiers temporaires
+*.pyc
